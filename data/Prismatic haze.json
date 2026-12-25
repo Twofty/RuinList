@@ -8,7 +8,13 @@
     "percentToQualify": "59",
     "password": "Free to copy",
     "records": [
-
-     
+        
+        {
+            "user": "Vairok",
+            "link": "https://youtu.be/VXHqe8OHmz8k",
+            "percent": 100,
+            "hz": 144
+         }
+  
     ]
 }
